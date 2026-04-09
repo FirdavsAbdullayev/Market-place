@@ -1,0 +1,79 @@
+/* Saira Stencil */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Saira */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Lobster Two */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+.Wrapper{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+}
+
+.LoginForm{
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 300px;
+    height: 300px;
+    align-items: center;
+    text-align: center;
+}
+
+.Title{
+    font-family: Saira;
+    color: blue;
+}
+
+.Inp{
+    border-radius: 5px;
+    width: 90%;
+    padding: 2px;
+    padding-left: 5px;
+    border: 2px solid blue;
+    margin-top: 15px;
+    font-family: Lobster Two;
+    color: darkblue;
+    font-size: large;
+}
+
+.Inp:hover{
+    border: 2px solid darkblue;
+}
+
+.Inp:focus{
+    border: 2px solid darkblue;
+    outline: none;
+}   
+
+.Inp::placeholder{
+    color: darkblue;
+}
+
+.LogBtn{
+    background-color: blue;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    color: white;
+    border: none;
+    height: 30px;
+    width: 50%;
+    font-family: Saira Stencil;
+}
+
+.LogBtn:active{
+    background-color: darkblue;
+}
+
+.Note{
+    color: white;
+    font-weight: 700;
+    font-family: Saira Stencil;
+    text-decoration: none;
+}

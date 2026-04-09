@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullname": "Ali Valiyev",
+      "login": "ali123",
+      "password": "12345",
+      "age": 25
+    },
+    {
+      "id": "5f7e",
+      "fullname": "",
+      "login": "",
+      "password": "",
+      "age": ""
+    },
+    {
+      "id": "4ebb",
+      "fullname": "Abdullayev Firdavs",
+      "login": "Abdullayev001",
+      "password": "1212",
+      "age": "12"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

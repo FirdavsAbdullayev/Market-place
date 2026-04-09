@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Minimalist Smart Watch",
+    "price": 199.00,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "price": 249.00,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Vintage Camera Lens",
+    "price": 599.00,
+    "category": "Photography",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Modern Sunglasses",
+    "price": 85.00,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Classic Red Sneakers",
+    "price": 120.00,
+    "category": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Premium Leather Bag",
+    "price": 350.00,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 7,
+    "name": "Mechanical Keyboard",
+    "price": 159.00,
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 8,
+    "name": "Wireless Gaming Mouse",
+    "price": 79.00,
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1527698266440-12104e498b76?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 9,
+    "name": "Ceramic Matte Vase",
+    "price": 45.00,
+    "category": "Minimal",
+    "image": "https://images.unsplash.com/photo-1581783898377-1c85bf937427?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 10,
+    "name": "Walnut Desk Organizer",
+    "price": 65.00,
+    "category": "Minimal",
+    "image": "https://images.unsplash.com/photo-1591129841117-3adfd313e34f?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 11,
+    "name": "Portable Bluetooth Speaker",
+    "price": 129.00,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1608156639585-34052e35b0b4?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 12,
+    "name": "Smart Table Lamp",
+    "price": 89.00,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1534073828943-f801091bb18c?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 13,
+    "name": "Organic Cotton Hoodie",
+    "price": 75.00,
+    "category": "Lifestyle",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 14,
+    "name": "Aluminum Laptop Stand",
+    "price": 40.00,
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 15,
+    "name": "Stainless Steel Bottle",
+    "price": 35.00,
+    "category": "Lifestyle",
+    "image": "https://images.unsplash.com/photo-1602143393494-1383856238b1?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 16,
+    "name": "Glass Coffee Dripper",
+    "price": 55.00,
+    "category": "Lifestyle",
+    "image": "https://images.unsplash.com/photo-1544787210-2211d44b8659?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 17,
+    "name": "Graphite Sketchbook",
+    "price": 28.00,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1586075010633-24703276133e?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 18,
+    "name": "E Ink Tablet",
+    "price": 399.00,
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 19,
+    "name": "Leather Card Holder",
+    "price": 45.00,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 20,
+    "name": "Minimalist Desk Pad",
+    "price": 30.00,
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1516383274235-5f42d6c6426d?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 21,
+    "name": "Noise Isolating Earbuds",
+    "price": 179.00,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 22,
+    "name": "Titanium Wristwatch",
+    "price": 450.00,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 23,
+    "name": "Soy Wax Candle",
+    "price": 24.00,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 24,
+    "name": "Black Denim Jacket",
+    "price": 110.00,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 25,
+    "name": "Wool Beanie",
+    "price": 32.00,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1576871337622-98d48d890e49?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 26,
+    "name": "Studio Microphone",
+    "price": 299.00,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 27,
+    "name": "Linen Bedding Set",
+    "price": 180.00,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 28,
+    "name": "Monogram Notebook",
+    "price": 22.00,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 29,
+    "name": "Mirrorless Camera Case",
+    "price": 55.00,
+    "category": "Photography",
+    "image": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 30,
+    "name": "Abstract Wall Art",
+    "price": 140.00,
+    "category": "Minimal",
+    "image": "https://images.unsplash.com/photo-1513519247388-4a26d18b4dd4?q=80&w=600&auto=format&fit=crop"
+  }
+]
